@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PriceWatch — Automated Price Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">📡</span>
+            <span class="brand-name">PriceWatch</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">Dashboard</a>
+            <a href="#">Alerts</a>
+            <a href="#">Reports</a>
+        </div>
+        <div class="nav-actions">
+            <span class="status-live"><span class="dot"></span>Live Tracking</span>
+        </div>
+    </nav>
+
+    <!-- Hero / Stats Row -->
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Automated Price Intelligence</h1>
+            <p>Real-time price monitoring across 50+ e-commerce platforms using Python web scraping. Get instant alerts
+                when prices drop.</p>
+            <div class="hero-badges">
+                <span class="badge python">🐍 Python</span>
+                <span class="badge bs4">BeautifulSoup4</span>
+                <span class="badge play">Playwright</span>
+                <span class="badge pandas">Pandas</span>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card">
+                <div class="stat-num">12,847</div>
+                <div class="stat-label">Products Tracked</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">98.4%</div>
+                <div class="stat-label">Uptime</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">5 min</div>
+                <div class="stat-label">Check Interval</div>
+            </div>
+            <div class="stat-card highlight">
+                <div class="stat-num">$4,320</div>
+                <div class="stat-label">Avg. Savings Found</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+        <!-- Left Panel -->
+        <section class="panel tracked-products">
+            <div class="panel-header">
+                <h2>Tracked Products</h2>
+                <span class="count-badge">24 items</span>
+            </div>
+            <div class="product-list">
+                <div class="product-item drop">
+                    <div class="product-thumb">📱</div>
+                    <div class="product-info">
+                        <div class="product-name">iPhone 15 Pro 256GB</div>
+                        <div class="product-site">amazon.com</div>
+                    </div>
+                    <div class="product-price">
+                        <div class="price-current">$949</div>
+                        <div class="price-change down">▼ $50 (5%)</div>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-thumb">💻</div>
+                    <div class="product-info">
+                        <div class="product-name">MacBook Air M3</div>
+                        <div class="product-site">bestbuy.com</div>
+                    </div>
+                    <div class="product-price">
+                        <div class="price-current">$1,099</div>
+                        <div class="price-change up">▲ $20 (2%)</div>
+                    </div>
+                </div>
+                <div class="product-item drop">
+                    <div class="product-thumb">🎧</div>
+                    <div class="product-info">
+                        <div class="product-name">Sony WH-1000XM5</div>
+                        <div class="product-site">amazon.com</div>
+                    </div>
+                    <div class="product-price">
+                        <div class="price-current">$279</div>
+                        <div class="price-change down">▼ $70 (20%)</div>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-thumb">⌚</div>
+                    <div class="product-info">
+                        <div class="product-name">Apple Watch Series 9</div>
+                        <div class="product-site">target.com</div>
+                    </div>
+                    <div class="product-price">
+                        <div class="price-current">$329</div>
+                        <div class="price-change neutral">— No change</div>
+                    </div>
+                </div>
+                <div class="product-item drop">
+                    <div class="product-thumb">🖥️</div>
+                    <div class="product-info">
+                        <div class="product-name">LG 27" 4K Monitor</div>
+                        <div class="product-site">newegg.com</div>
+                    </div>
+                    <div class="product-price">
+                        <div class="price-current">$349</div>
+                        <div class="price-change down">▼ $80 (19%)</div>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-thumb">🎮</div>
+                    <div class="product-info">
+                        <div class="product-name">PS5 Console Bundle</div>
+                        <div class="product-site">walmart.com</div>
+                    </div>
+                    <div class="product-price">
+                        <div class="price-current">$499</div>
+                        <div class="price-change neutral">— No change</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panel -->
+        <section class="right-panels">
+            <!-- Price Chart -->
+            <div class="panel chart-panel">
+                <div class="panel-header">
+                    <h2>Price History — iPhone 15 Pro</h2>
+                    <div class="chart-tabs">
+                        <button class="tab active">7D</button>
+                        <button class="tab">30D</button>
+                        <button class="tab">90D</button>
+                    </div>
+                </div>
+                <div class="chart-wrapper">
+                    <svg viewBox="0 0 600 200" class="chart-svg" preserveAspectRatio="none">
+                        <defs>
+                            <linearGradient id="lineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#10b981;stop-opacity:0.35" />
+                                <stop offset="100%" style="stop-color:#10b981;stop-opacity:0" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Grid lines -->
+                        <line x1="0" y1="40" x2="600" y2="40" stroke="#1e293b" stroke-width="1" />
+                        <line x1="0" y1="80" x2="600" y2="80" stroke="#1e293b" stroke-width="1" />
+                        <line x1="0" y1="120" x2="600" y2="120" stroke="#1e293b" stroke-width="1" />
+                        <line x1="0" y1="160" x2="600" y2="160" stroke="#1e293b" stroke-width="1" />
+                        <!-- Area fill -->
+                        <path
+                            d="M0,120 C60,100 100,130 150,110 C200,90 230,140 280,100 C330,60 380,90 420,70 C460,50 500,130 550,90 L600,80 L600,200 L0,200 Z"
+                            fill="url(#lineGrad)" />
+                        <!-- Line -->
+                        <path
+                            d="M0,120 C60,100 100,130 150,110 C200,90 230,140 280,100 C330,60 380,90 420,70 C460,50 500,130 550,90 L600,80"
+                            fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+                        <!-- Drop point highlight -->
+                        <circle cx="600" cy="80" r="5" fill="#10b981" />
+                        <line x1="600" y1="0" x2="600" y2="200" stroke="#10b981" stroke-width="1"
+                            stroke-dasharray="4" />
+                    </svg>
+                    <div class="chart-labels">
+                        <span>Mar 1</span><span>Mar 2</span><span>Mar 3</span><span>Mar 4</span><span>Mar
+                            5</span><span>Mar 6</span><span>Today</span>
+                    </div>
+                    <div class="price-labels">
+                        <span>$1,050</span>
+                        <span>$1,010</span>
+                        <span>$970</span>
+                        <span>$949</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alerts -->
+            <div class="panel alerts-panel">
+                <div class="panel-header">
+                    <h2>🔔 Recent Alerts</h2>
+                </div>
+                <div class="alert-list">
+                    <div class="alert-item alert-drop">
+                        <div class="alert-icon">🔻</div>
+                        <div class="alert-body">
+                            <div class="alert-title">Price Drop — Sony Headphones</div>
+                            <div class="alert-detail">$349 → $279 · amazon.com · 2 min ago</div>
+                        </div>
+                        <span class="alert-tag drop">-20%</span>
+                    </div>
+                    <div class="alert-item alert-drop">
+                        <div class="alert-icon">🔻</div>
+                        <div class="alert-body">
+                            <div class="alert-title">Price Drop — iPhone 15 Pro</div>
+                            <div class="alert-detail">$999 → $949 · amazon.com · 1 hr ago</div>
+                        </div>
+                        <span class="alert-tag drop">-5%</span>
+                    </div>
+                    <div class="alert-item alert-back">
+                        <div class="alert-icon">✅</div>
+                        <div class="alert-body">
+                            <div class="alert-title">Back In Stock — PS5 Bundle</div>
+                            <div class="alert-detail">walmart.com · 3 hrs ago</div>
+                        </div>
+                        <span class="alert-tag stock">In Stock</span>
+                    </div>
+                    <div class="alert-item alert-rise">
+                        <div class="alert-icon">🔺</div>
+                        <div class="alert-body">
+                            <div class="alert-title">Price Rise — MacBook Air M3</div>
+                            <div class="alert-detail">$1,079 → $1,099 · bestbuy.com · 5 hrs ago</div>
+                        </div>
+                        <span class="alert-tag rise">+2%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Tech Stack Footer -->
+    <footer class="tech-footer">
+        <div class="tech-title">⚙️ Built with</div>
+        <div class="tech-tags">
+            <span>Python 3.11</span>
+            <span>BeautifulSoup4</span>
+            <span>Playwright</span>
+            <span>Pandas</span>
+            <span>SQLite</span>
+            <span>SMTP Alerts</span>
+            <span>GitHub Actions (Scheduler)</span>
+        </div>
+        <div class="tech-credit">Portfolio project by Andika Zulist · Built for Upwork demonstration</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
