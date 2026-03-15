@@ -6,6 +6,9 @@ A price intelligence dashboard UI built to demonstrate automated e-commerce pric
 ![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat&logo=playwright&logoColor=white)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup4-4B8BBE?style=flat)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-brightgreen?style=flat)](https://zaydensth.github.io/pricewatch-tracker/)
+
+🌐 **[View Live Demo](https://zaydensth.github.io/pricewatch-tracker/)**
 
 ---
 
